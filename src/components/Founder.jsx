@@ -1,5 +1,9 @@
+import React from "react";
 import { motion } from "framer-motion";
 import { Award, UserCheck, ClipboardList } from "lucide-react";
+
+// IMPORT YOUR IMAGE - This ensures it works on Vercel
+import founderImg from "../assets/founder.jpeg";
 
 const Founder = () => {
     return (
@@ -17,16 +21,14 @@ const Founder = () => {
                     transition={{ duration: 0.6 }}
                     className="flex justify-center"
                 >
-                    <div className="bg-emerald-50 p-4 rounded-3xl w-full md:w-auto">
+                    <div className="bg-white p-3 rounded-3xl shadow-xl w-full max-w-md md:max-w-none">
                         <img
-                            src="/src/assets/founder.jpeg"
-                            alt="Founder"
-                            className="w-full md:w-auto h-64 sm:h-80 md:h-96 lg:h-[500px] object-cover rounded-3xl"
+                            src={founderImg}
+                            alt="NutriVance Founder"
+                            className="w-full h-[400px] md:h-[500px] lg:h-[600px] object-cover rounded-2xl"
                         />
                     </div>
                 </motion.div>
-
-
 
                 {/* Founder Content */}
                 <motion.div
@@ -35,49 +37,60 @@ const Founder = () => {
                     viewport={{ once: true }}
                     transition={{ duration: 0.6 }}
                 >
-                    <span className="text-sm font-semibold text-emerald-600 uppercase tracking-wide">
+                    <span className="text-sm font-semibold text-emerald-600 uppercase tracking-widest">
                         Meet the Founder
                     </span>
 
-                    <h2 className="mt-2 text-2xl md:text-4xl font-bold text-gray-900">
-                        Founder & Certified Nutrition Expert
+                    <h2 className="mt-2 text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
+                        Expertise Built on <span className="text-emerald-600">Science & Care</span>
                     </h2>
 
-                    <p className="mt-4 text-gray-600 leading-relaxed">
-                        Hi, I’m the founder of NutriVance — a certified nutrition professional
-                        with over a decade of experience in nutrition and wellness. I’ve
-                        dedicated my career to helping individuals achieve real, lasting
-                        health through practical, science-backed, and sustainable guidance.
-                    </p>
+                    <div className="mt-6 space-y-4 text-gray-600 text-lg leading-relaxed">
+                        <p>
+                            Hi, I’m the founder of NutriVance — a certified nutrition professional
+                            with over a decade of experience. I’ve dedicated my career to
+                            helping individuals achieve real, lasting health through practical,
+                            science-backed guidance.
+                        </p>
 
-                    <p className="mt-4 text-gray-600 leading-relaxed">
-                        I have worked with people across different age groups and health
-                        conditions, supporting improvements in confidence, energy, and
-                        everyday lifestyle using realistic nutrition strategies that fit
-                        modern routines.
-                    </p>
+                        <p>
+                            My approach isn't about restriction; it's about <strong>empowerment</strong>.
+                            I help you build realistic nutrition strategies that fit your
+                            modern routine, supporting improvements in confidence, energy,
+                            and long-term wellness.
+                        </p>
+                    </div>
 
                     {/* Highlights */}
-                    <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <div className="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-6 pt-8 border-t border-emerald-200">
                         <div className="flex flex-col items-start">
-                            <Award className="text-emerald-600" size={28} />
-                            <p className="mt-2 text-sm text-gray-700 font-medium">
-                                10+ Years Experience
+                            <div className="bg-emerald-100 p-2 rounded-lg">
+                                <Award className="text-emerald-600" size={24} />
+                            </div>
+                            <p className="mt-3 text-sm text-gray-800 font-bold uppercase tracking-tight">
+                                10+ Years
                             </p>
+                            <p className="text-xs text-gray-500">Industry Expertise</p>
                         </div>
 
                         <div className="flex flex-col items-start">
-                            <UserCheck className="text-emerald-600" size={28} />
-                            <p className="mt-2 text-sm text-gray-700 font-medium">
-                                Certified Nutritionist
+                            <div className="bg-emerald-100 p-2 rounded-lg">
+                                <UserCheck className="text-emerald-600" size={24} />
+                            </div>
+                            <p className="mt-3 text-sm text-gray-800 font-bold uppercase tracking-tight">
+                                Certified
                             </p>
+                            <p className="text-xs text-gray-500">Nutrition Specialist</p>
                         </div>
 
                         <div className="flex flex-col items-start">
-                            <ClipboardList className="text-emerald-600" size={28} />
-                            <p className="mt-2 text-sm text-gray-700 font-medium">
-                                Personalized Programs
+                            <div className="bg-emerald-100 p-2 rounded-lg">
+                                <ClipboardList className="text-emerald-600" size={24} />
+                            </div>
+                            <p className="mt-3 text-sm text-gray-800 font-bold uppercase tracking-tight">
+                                Personalized
                             </p>
+                            <p className="text-xs text-gray-500">Curated Programs</p>
                         </div>
                     </div>
                 </motion.div>

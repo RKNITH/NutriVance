@@ -2,17 +2,20 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { CheckCircle2, ChevronLeft, ChevronRight } from 'lucide-react';
 
-const transformationImages = [
-    '/src/assets/doc-1.jpeg',
-    '/src/assets/doc-2.jpeg',
-    '/src/assets/doc-3.jpeg',
-    '/src/assets/doc-4.jpeg',
-    '/src/assets/doc-5.jpeg'
-];
+// IMPORT YOUR IMAGES - This ensures Vite bundles them for Vercel
+import img1 from '../assets/doc-1.jpeg';
+import img2 from '../assets/doc-2.jpeg';
+import img3 from '../assets/doc-3.jpeg';
+import img4 from '../assets/doc-4.jpeg';
+import img5 from '../assets/doc-5.jpeg';
+
+// Array using the imported variables
+const transformationImages = [img1, img2, img3, img4, img5];
 
 const Transformation = () => {
     const [currentIndex, setCurrentIndex] = useState(0);
 
+    // Automatic sliding every 5 seconds
     useEffect(() => {
         const interval = setInterval(() => {
             setCurrentIndex(prev => (prev === transformationImages.length - 1 ? 0 : prev + 1));
@@ -32,6 +35,7 @@ const Transformation = () => {
         <section className="py-24 bg-gradient-to-b from-slate-50 to-emerald-50/30" id="results">
             <div className="max-w-7xl mx-auto px-4">
 
+                {/* Section Header */}
                 <div className="text-center mb-16">
                     <motion.h2
                         initial={{ opacity: 0, y: 20 }}
@@ -46,8 +50,10 @@ const Transformation = () => {
                     </p>
                 </div>
 
+                {/* Grid Layout */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
 
+                    {/* Left: Image Carousel */}
                     <div className="relative group">
                         <motion.div
                             initial={{ opacity: 0, scale: 0.95 }}
@@ -64,11 +70,12 @@ const Transformation = () => {
                                     animate={{ opacity: 1, x: 0 }}
                                     exit={{ opacity: 0, x: -30 }}
                                     transition={{ duration: 0.5, ease: "easeInOut" }}
-                                    alt="Transformation Journey"
+                                    alt={`Transformation ${currentIndex + 1}`}
                                     className="w-full h-full object-cover"
                                 />
                             </AnimatePresence>
 
+                            {/* Floating Labels */}
                             <div className="absolute bottom-6 left-6 right-6 flex justify-between pointer-events-none">
                                 <span className="bg-orange-600/90 backdrop-blur-md text-white px-5 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">
                                     Before
@@ -79,6 +86,7 @@ const Transformation = () => {
                             </div>
                         </motion.div>
 
+                        {/* Arrows */}
                         <button
                             onClick={prevSlide}
                             className="absolute left-4 top-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-sm p-3 rounded-full shadow-xl text-emerald-700 hover:bg-emerald-600 hover:text-white transition-all opacity-0 group-hover:opacity-100 z-10 hidden md:block"
@@ -92,6 +100,7 @@ const Transformation = () => {
                             <ChevronRight size={24} />
                         </button>
 
+                        {/* Dots */}
                         <div className="flex justify-center gap-3 mt-6">
                             {transformationImages.map((_, idx) => (
                                 <button
@@ -104,6 +113,7 @@ const Transformation = () => {
                         </div>
                     </div>
 
+                    {/* Right: Content */}
                     <div className="space-y-8">
                         <div className="space-y-4">
                             <h3 className="text-2xl md:text-4xl font-bold text-gray-900 leading-tight">
