@@ -11,7 +11,8 @@ import logo from "../assets/logo.jpeg";
 
 const Footer = () => {
     return (
-        <footer className="bg-gray-50 border-t border-gray-100">
+        /* Switched to a slightly warmer gray-50 for a premium feel */
+        <footer className="bg-amber-50/20 border-t border-amber-100">
             <div className="max-w-7xl mx-auto px-4 py-14">
 
                 {/* Top Section */}
@@ -20,16 +21,17 @@ const Footer = () => {
                     {/* Brand */}
                     <div>
                         <div
-                            className="cursor-pointer transition-transform duration-300 hover:scale-105"
+                            className="cursor-pointer transition-transform duration-300 hover:scale-105 inline-block"
                             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
                         >
                             <img
                                 src={logo}
                                 alt="NutriVance Logo"
-                                className="h-10 md:h-12 w-10 md:w-12 rounded-full object-cover border-2 border-emerald-100 shadow-sm"
+                                /* Updated border to Crimson Red */
+                                className="h-12 w-12 rounded-full object-cover border-2 border-red-700 shadow-md"
                             />
                         </div>
-                        <p className="mt-4 text-sm text-gray-600 leading-relaxed">
+                        <p className="mt-4 text-sm text-gray-700 leading-relaxed font-medium">
                             NutriVance is a nutrition and wellness platform offering
                             science-based, honest, and sustainable guidance to support
                             long-term health and everyday wellbeing.
@@ -38,68 +40,69 @@ const Footer = () => {
 
                     {/* Contact Info */}
                     <div>
-                        <h4 className="text-sm font-semibold text-gray-900 uppercase tracking-wide">
+                        <h4 className="text-xs font-black text-gray-900 uppercase tracking-[0.2em]">
                             Contact
                         </h4>
 
-                        <div className="mt-4 space-y-3 text-sm text-gray-600">
-                            <div className="flex items-center gap-3">
-                                <Phone size={16} className="text-emerald-600" />
-                                <span>+91 91234 56780</span>
+                        <div className="mt-6 space-y-4 text-sm text-gray-700">
+                            <div className="flex items-center gap-3 hover:text-red-700 transition-colors cursor-default">
+                                <Phone size={18} className="text-red-700" />
+                                <span className="font-semibold">+91 91234 56780</span>
                             </div>
 
-                            <div className="flex items-center gap-3">
-                                <Mail size={16} className="text-emerald-600" />
-                                <span>support@nutrivancehealth.com</span>
+                            <div className="flex items-center gap-3 hover:text-red-700 transition-colors cursor-default">
+                                <Mail size={18} className="text-red-700" />
+                                <span className="font-semibold">support@nutrivancehealth.com</span>
                             </div>
 
-                            <div className="flex items-center gap-3">
-                                <Globe size={16} className="text-emerald-600" />
-                                <span>www.abc.com</span>
+                            <div className="flex items-center gap-3 hover:text-red-700 transition-colors cursor-default">
+                                <Globe size={18} className="text-red-700" />
+                                <span className="font-semibold">www.abc.com</span>
                             </div>
                         </div>
                     </div>
 
                     {/* Social Links */}
                     <div>
-                        <h4 className="text-sm font-semibold text-gray-900 uppercase tracking-wide">
+                        <h4 className="text-xs font-black text-gray-900 uppercase tracking-[0.2em]">
                             Follow Us
                         </h4>
 
-                        <div className="mt-4 flex gap-4">
+                        <div className="mt-6 flex gap-4">
                             <a
                                 href="https://www.facebook.com/nutrivancehealth"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="p-2 rounded-full bg-white border border-gray-200 hover:bg-emerald-50 transition"
+                                /* Hover effect switches to Gold/Amber */
+                                className="p-2.5 rounded-xl bg-white border border-amber-200 hover:bg-amber-500 hover:text-white transition-all duration-300 shadow-sm"
                             >
-                                <Facebook size={18} className="text-emerald-600" />
+                                <Facebook size={20} className="text-amber-600 group-hover:text-white" />
                             </a>
 
                             <a
                                 href="https://www.instagram.com/nutrivancehealth"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="p-2 rounded-full bg-white border border-gray-200 hover:bg-emerald-50 transition"
+                                className="p-2.5 rounded-xl bg-white border border-amber-200 hover:bg-amber-500 hover:text-white transition-all duration-300 shadow-sm"
                             >
-                                <Instagram size={18} className="text-emerald-600" />
+                                <Instagram size={20} className="text-amber-600 group-hover:text-white" />
                             </a>
 
                             <a
                                 href="https://www.youtube.com/@nutrivancehealth"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="p-2 rounded-full bg-white border border-gray-200 hover:bg-emerald-50 transition"
+                                className="p-2.5 rounded-xl bg-white border border-amber-200 hover:bg-amber-500 hover:text-white transition-all duration-300 shadow-sm"
                             >
-                                <Youtube size={18} className="text-emerald-600" />
+                                <Youtube size={20} className="text-amber-600 group-hover:text-white" />
                             </a>
                         </div>
                     </div>
                 </div>
 
                 {/* Bottom Bar */}
-                <div className="mt-10 pt-6 border-t border-gray-200 text-center text-sm text-gray-500">
-                    © {new Date().getFullYear()} NutriVance. All rights reserved.
+                <div className="mt-14 pt-8 border-t border-amber-100 text-center text-xs font-bold text-gray-500 uppercase tracking-widest">
+                    © {new Date().getFullYear()} NutriVance. Designed for Performance.
                 </div>
             </div>
         </footer>

@@ -10,7 +10,8 @@ const Contact = () => {
     return (
         <section
             id="contact"
-            className="py-20 bg-emerald-50"
+            /* Background updated to match the Focus Areas subtle amber warmth */
+            className="py-20 bg-amber-50/40"
         >
             <div className="max-w-7xl mx-auto px-4">
 
@@ -22,15 +23,15 @@ const Contact = () => {
                     transition={{ duration: 0.6 }}
                     className="max-w-3xl"
                 >
-                    <span className="text-sm font-semibold text-emerald-600 uppercase tracking-wide">
+                    <span className="text-sm font-extrabold text-red-700 uppercase tracking-[0.2em]">
                         Contact Us
                     </span>
 
-                    <h2 className="mt-2 text-2xl md:text-4xl font-bold text-gray-900">
-                        Start Your Health Journey with NutriVance
+                    <h2 className="mt-2 text-3xl md:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
+                        Start Your Health Journey with <span className="text-red-700">NutriVance</span>
                     </h2>
 
-                    <p className="mt-4 text-gray-600 text-base md:text-lg">
+                    <p className="mt-6 text-gray-700 text-lg md:text-xl leading-relaxed">
                         Have questions or ready to begin? Reach out through your preferred
                         channel — we’re here to guide you every step of the way.
                     </p>
@@ -46,15 +47,15 @@ const Contact = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.5 }}
-                        className="p-6 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition block"
+                        className="p-8 bg-white rounded-3xl border border-amber-100 shadow-sm hover:shadow-2xl hover:shadow-red-100 transition-all group block"
                     >
-                        <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-emerald-100">
-                            <Phone className="text-emerald-600" size={22} />
+                        <div className="flex items-center justify-center w-14 h-14 rounded-2xl bg-red-50 text-red-700 group-hover:bg-red-700 group-hover:text-white transition-all duration-300">
+                            <Phone size={24} />
                         </div>
-                        <h3 className="mt-4 text-lg font-semibold text-gray-900">
+                        <h3 className="mt-6 text-xl font-bold text-gray-900">
                             Call Us
                         </h3>
-                        <p className="mt-2 text-sm text-gray-600">
+                        <p className="mt-2 text-gray-600 font-medium">
                             +91 91234 56780
                         </p>
                     </motion.a>
@@ -68,16 +69,16 @@ const Contact = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.5, delay: 0.1 }}
-                        className="p-6 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition block"
+                        className="p-8 bg-white rounded-3xl border border-amber-100 shadow-sm hover:shadow-2xl hover:shadow-amber-100 transition-all group block"
                     >
-                        <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-emerald-100">
-                            <MessageCircle className="text-emerald-600" size={22} />
+                        <div className="flex items-center justify-center w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 group-hover:bg-amber-500 group-hover:text-white transition-all duration-300">
+                            <MessageCircle size={24} />
                         </div>
-                        <h3 className="mt-4 text-lg font-semibold text-gray-900">
+                        <h3 className="mt-6 text-xl font-bold text-gray-900">
                             WhatsApp
                         </h3>
-                        <p className="mt-2 text-sm text-gray-600">
-                            Chat for quick consultation
+                        <p className="mt-2 text-gray-600 font-medium">
+                            Quick Consultation
                         </p>
                     </motion.a>
 
@@ -88,15 +89,15 @@ const Contact = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.5, delay: 0.2 }}
-                        className="p-6 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition block"
+                        className="p-8 bg-white rounded-3xl border border-amber-100 shadow-sm hover:shadow-2xl hover:shadow-red-100 transition-all group block"
                     >
-                        <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-emerald-100">
-                            <Mail className="text-emerald-600" size={22} />
+                        <div className="flex items-center justify-center w-14 h-14 rounded-2xl bg-red-50 text-red-700 group-hover:bg-red-700 group-hover:text-white transition-all duration-300">
+                            <Mail size={24} />
                         </div>
-                        <h3 className="mt-4 text-lg font-semibold text-gray-900">
+                        <h3 className="mt-6 text-xl font-bold text-gray-900">
                             Email Us
                         </h3>
-                        <p className="mt-2 text-sm text-gray-600">
+                        <p className="mt-2 text-sm text-gray-600 truncate font-medium">
                             support@nutrivancehealth.com
                         </p>
                     </motion.a>
@@ -110,15 +111,15 @@ const Contact = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.5, delay: 0.3 }}
-                        className="p-6 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition block"
+                        className="p-8 bg-white rounded-3xl border border-amber-100 shadow-sm hover:shadow-2xl hover:shadow-amber-100 transition-all group block"
                     >
-                        <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-emerald-100">
-                            <Globe className="text-emerald-600" size={22} />
+                        <div className="flex items-center justify-center w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 group-hover:bg-amber-500 group-hover:text-white transition-all duration-300">
+                            <Globe size={24} />
                         </div>
-                        <h3 className="mt-4 text-lg font-semibold text-gray-900">
+                        <h3 className="mt-6 text-xl font-bold text-gray-900">
                             Website
                         </h3>
-                        <p className="mt-2 text-sm text-gray-600">
+                        <p className="mt-2 text-gray-600 font-medium">
                             www.abc.com
                         </p>
                     </motion.a>

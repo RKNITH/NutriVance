@@ -32,7 +32,8 @@ const Transformation = () => {
     };
 
     return (
-        <section className="py-24 bg-gradient-to-b from-slate-50 to-emerald-50/30" id="results">
+        /* Background updated to a soft amber/gold tint to match logo wings */
+        <section className="py-24 bg-gradient-to-b from-slate-50 to-amber-50/30" id="results">
             <div className="max-w-7xl mx-auto px-4">
 
                 {/* Section Header */}
@@ -41,9 +42,9 @@ const Transformation = () => {
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="text-3xl md:text-5xl font-bold text-gray-900 mb-4 tracking-tight"
+                        className="text-3xl md:text-5xl font-extrabold text-gray-900 mb-4 tracking-tight"
                     >
-                        Real Results, <span className="text-emerald-600">Sustainable Change</span>
+                        Real Results, <span className="text-red-700">Sustainable Change</span>
                     </motion.h2>
                     <p className="text-gray-600 max-w-2xl mx-auto italic text-lg md:text-xl leading-relaxed">
                         "NutriVance believes in honest, safe, and transparent nutrition support that keeps individuals motivated."
@@ -60,7 +61,8 @@ const Transformation = () => {
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.6 }}
-                            className="relative w-full rounded-3xl overflow-hidden shadow-2xl bg-white aspect-[4/5] md:aspect-square lg:aspect-[4/3]"
+                            /* Added red/gold border accent */
+                            className="relative w-full rounded-3xl overflow-hidden shadow-2xl bg-white border-4 border-white aspect-[4/5] md:aspect-square lg:aspect-[4/3]"
                         >
                             <AnimatePresence mode="wait">
                                 <motion.img
@@ -75,38 +77,38 @@ const Transformation = () => {
                                 />
                             </AnimatePresence>
 
-                            {/* Floating Labels */}
+                            {/* Floating Labels - Matches the Orange-Red and Gold theme */}
                             <div className="absolute bottom-6 left-6 right-6 flex justify-between pointer-events-none">
-                                <span className="bg-orange-600/90 backdrop-blur-md text-white px-5 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">
+                                <span className="bg-red-700/90 backdrop-blur-md text-white px-5 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">
                                     Before
                                 </span>
-                                <span className="bg-emerald-600/90 backdrop-blur-md text-white px-5 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">
+                                <span className="bg-amber-500/90 backdrop-blur-md text-white px-5 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">
                                     After
                                 </span>
                             </div>
                         </motion.div>
 
-                        {/* Arrows */}
+                        {/* Arrows - Updated to Red-700 */}
                         <button
                             onClick={prevSlide}
-                            className="absolute left-4 top-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-sm p-3 rounded-full shadow-xl text-emerald-700 hover:bg-emerald-600 hover:text-white transition-all opacity-0 group-hover:opacity-100 z-10 hidden md:block"
+                            className="absolute left-4 top-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-sm p-3 rounded-full shadow-xl text-red-700 hover:bg-red-700 hover:text-white transition-all opacity-0 group-hover:opacity-100 z-10 hidden md:block"
                         >
                             <ChevronLeft size={24} />
                         </button>
                         <button
                             onClick={nextSlide}
-                            className="absolute right-4 top-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-sm p-3 rounded-full shadow-xl text-emerald-700 hover:bg-emerald-600 hover:text-white transition-all opacity-0 group-hover:opacity-100 z-10 hidden md:block"
+                            className="absolute right-4 top-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-sm p-3 rounded-full shadow-xl text-red-700 hover:bg-red-700 hover:text-white transition-all opacity-0 group-hover:opacity-100 z-10 hidden md:block"
                         >
                             <ChevronRight size={24} />
                         </button>
 
-                        {/* Dots */}
+                        {/* Dots - Updated to Red-700 and Amber-200 */}
                         <div className="flex justify-center gap-3 mt-6">
                             {transformationImages.map((_, idx) => (
                                 <button
                                     key={idx}
                                     onClick={() => setCurrentIndex(idx)}
-                                    className={`h-2 rounded-full transition-all duration-300 ${idx === currentIndex ? 'w-10 bg-emerald-600' : 'w-2 bg-emerald-200 hover:bg-emerald-300'
+                                    className={`h-2 rounded-full transition-all duration-300 ${idx === currentIndex ? 'w-10 bg-red-700' : 'w-2 bg-amber-200 hover:bg-amber-300'
                                         }`}
                                 />
                             ))}
@@ -116,8 +118,8 @@ const Transformation = () => {
                     {/* Right: Content */}
                     <div className="space-y-8">
                         <div className="space-y-4">
-                            <h3 className="text-2xl md:text-4xl font-bold text-gray-900 leading-tight">
-                                The NutriVance Approach to <span className="text-emerald-600">Real Growth</span>
+                            <h3 className="text-2xl md:text-4xl font-extrabold text-gray-900 leading-tight">
+                                The NutriVance Approach to <span className="text-red-700">Real Growth</span>
                             </h3>
                             <p className="text-gray-600 text-lg">
                                 We focus on metabolic health and hormonal balance to ensure your results aren't just visible, but permanent.
@@ -137,22 +139,24 @@ const Transformation = () => {
                                     whileInView={{ opacity: 1, x: 0 }}
                                     viewport={{ once: true }}
                                     transition={{ delay: index * 0.1 }}
-                                    className="flex items-start gap-3 text-gray-700 text-lg"
+                                    className="flex items-start gap-3 text-gray-700 text-lg font-medium"
                                 >
-                                    <CheckCircle2 className="text-emerald-500 w-6 h-6 mt-1 flex-shrink-0" />
+                                    {/* Icon updated to Amber-500 (Gold) */}
+                                    <CheckCircle2 className="text-amber-500 w-6 h-6 mt-1 flex-shrink-0" />
                                     <span>{item}</span>
                                 </motion.li>
                             ))}
                         </ul>
 
-                        <div className="pt-6 border-t border-emerald-100">
-                            <p className="text-emerald-700 text-sm mb-4 font-semibold uppercase tracking-wider">
+                        <div className="pt-6 border-t border-amber-100">
+                            <p className="text-red-700 text-sm mb-4 font-bold uppercase tracking-widest">
                                 100+ Successful Transformations
                             </p>
                             <motion.button
                                 whileHover={{ scale: 1.02 }}
                                 whileTap={{ scale: 0.98 }}
-                                className="w-full sm:w-auto bg-emerald-600 text-white px-10 py-4 rounded-xl font-bold shadow-xl shadow-emerald-200/50 hover:bg-emerald-700 transition-all duration-300"
+                                /* Button updated to Red-700 with Amber shadow */
+                                className="w-full sm:w-auto bg-red-700 text-white px-10 py-4 rounded-xl font-extrabold shadow-xl shadow-amber-200/50 hover:bg-red-800 transition-all duration-300"
                             >
                                 Start Your Transformation
                             </motion.button>

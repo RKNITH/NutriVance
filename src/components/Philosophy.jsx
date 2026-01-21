@@ -17,15 +17,17 @@ const Philosophy = () => {
                     transition={{ duration: 0.6 }}
                     className="max-w-3xl"
                 >
-                    <span className="text-sm font-semibold text-emerald-600 uppercase tracking-wide">
+                    {/* Label updated to Red-700 */}
+                    <span className="text-sm font-extrabold text-red-700 uppercase tracking-[0.2em]">
                         Our Philosophy
                     </span>
 
-                    <h2 className="mt-2 text-2xl md:text-4xl font-bold text-gray-900">
-                        Sustainable Transformation
+                    {/* Heading updated to Black/ExtraBold */}
+                    <h2 className="mt-2 text-3xl md:text-5xl font-extrabold text-gray-900 leading-tight">
+                        Sustainable <span className="text-red-700">Transformation</span>
                     </h2>
 
-                    <p className="mt-4 text-gray-600 text-base md:text-lg">
+                    <p className="mt-6 text-gray-600 text-lg md:text-xl leading-relaxed">
                         No shortcuts. No extreme diets. Just smart nutrition that fits real
                         life — designed to support your body, routine, and long-term health.
                     </p>
@@ -40,13 +42,16 @@ const Philosophy = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.5 }}
-                        className="p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition"
+                        /* Added hover shadow in Red */
+                        className="p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-xl hover:shadow-red-50 transition-all group"
                     >
-                        <RefreshCcw className="text-emerald-600" size={32} />
-                        <h3 className="mt-4 text-lg font-semibold text-gray-900">
+                        <div className="w-14 h-14 bg-red-50 rounded-2xl flex items-center justify-center group-hover:bg-red-700 transition-colors">
+                            <RefreshCcw className="text-red-700 group-hover:text-white transition-colors" size={32} />
+                        </div>
+                        <h3 className="mt-6 text-xl font-bold text-gray-900">
                             Real-Life Friendly
                         </h3>
-                        <p className="mt-2 text-gray-600 text-sm leading-relaxed">
+                        <p className="mt-3 text-gray-600 leading-relaxed">
                             Nutrition plans that work with your daily routine — not against
                             it. Simple, practical, and easy to follow.
                         </p>
@@ -58,13 +63,16 @@ const Philosophy = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.5, delay: 0.1 }}
-                        className="p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition"
+                        /* Added hover shadow in Amber/Gold */
+                        className="p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-xl hover:shadow-amber-50 transition-all group"
                     >
-                        <ShieldCheck className="text-emerald-600" size={32} />
-                        <h3 className="mt-4 text-lg font-semibold text-gray-900">
+                        <div className="w-14 h-14 bg-amber-50 rounded-2xl flex items-center justify-center group-hover:bg-amber-500 transition-colors">
+                            <ShieldCheck className="text-amber-600 group-hover:text-white transition-colors" size={32} />
+                        </div>
+                        <h3 className="mt-6 text-xl font-bold text-gray-900">
                             Honest & Safe Guidance
                         </h3>
-                        <p className="mt-2 text-gray-600 text-sm leading-relaxed">
+                        <p className="mt-3 text-gray-600 leading-relaxed">
                             No false promises or risky approaches. Every recommendation is
                             transparent, ethical, and science-backed.
                         </p>
@@ -76,13 +84,15 @@ const Philosophy = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.5, delay: 0.2 }}
-                        className="p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition"
+                        className="p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-xl hover:shadow-red-50 transition-all group"
                     >
-                        <TrendingUp className="text-emerald-600" size={32} />
-                        <h3 className="mt-4 text-lg font-semibold text-gray-900">
+                        <div className="w-14 h-14 bg-red-50 rounded-2xl flex items-center justify-center group-hover:bg-red-700 transition-colors">
+                            <TrendingUp className="text-red-700 group-hover:text-white transition-colors" size={32} />
+                        </div>
+                        <h3 className="mt-6 text-xl font-bold text-gray-900">
                             Long-Term Results
                         </h3>
-                        <p className="mt-2 text-gray-600 text-sm leading-relaxed">
+                        <p className="mt-3 text-gray-600 leading-relaxed">
                             The goal isn’t temporary change — it’s building healthy habits
                             that clients can maintain confidently for life.
                         </p>
