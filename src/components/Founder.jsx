@@ -19,7 +19,7 @@ const Founder = () => {
                 >
                     <div className="bg-emerald-50 p-4 rounded-3xl w-full md:w-auto">
                         <img
-                            src="https://www.seekpng.com/png/detail/60-604032_old-man-png.png"
+                            src="/src/assets/founder.jpeg"
                             alt="Founder"
                             className="w-full md:w-auto h-64 sm:h-80 md:h-96 lg:h-[500px] object-cover rounded-3xl"
                         />

@@ -7,6 +7,8 @@ import {
     Youtube,
 } from "lucide-react";
 
+import logo from "../assets/logo.jpeg";
+
 const Footer = () => {
     return (
         <footer className="bg-gray-50 border-t border-gray-100">
@@ -17,9 +19,16 @@ const Footer = () => {
 
                     {/* Brand */}
                     <div>
-                        <h3 className="text-xl font-bold text-emerald-600">
-                            Nutri<span className="text-gray-900">Vance</span>
-                        </h3>
+                        <div
+                            className="cursor-pointer transition-transform duration-300 hover:scale-105"
+                            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+                        >
+                            <img
+                                src={logo}
+                                alt="NutriVance Logo"
+                                className="h-10 md:h-12 w-10 md:w-12 rounded-full object-cover border-2 border-emerald-100 shadow-sm"
+                            />
+                        </div>
                         <p className="mt-4 text-sm text-gray-600 leading-relaxed">
                             NutriVance is a nutrition and wellness platform offering
                             science-based, honest, and sustainable guidance to support
