@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { CheckCircle, MessageCircle } from "lucide-react";
-
+import hero from '../assets/hero.png'
 const Hero = () => {
     return (
         /* Changed background gradient to use a light Amber/Gold tint to match logo wings */
@@ -72,7 +72,7 @@ const Hero = () => {
                     className="flex justify-center bg-gradient-to-tr from-amber-100/40 to-white p-6 rounded-3xl"
                 >
                     <img
-                        src="http://images.huffingtonpost.com/2016-06-23-1466709798-3861111-FITNESSWOMAN.jpg"
+                        src={hero}
                         alt="Healthy nutrition and lifestyle"
                         className="w-full md:w-[400px] lg:w-[450px] 
                                h-64 sm:h-80 md:h-96 lg:h-[500px] 
